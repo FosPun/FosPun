@@ -1,6 +1,6 @@
 # 🎮 M'aider
 
-> Делаю игры на геймджемах и собираю приложения с помощью AI.
+> Стиль readme взаимствован у HappySuron.
 
 ![Unity](https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white)
