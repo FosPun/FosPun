@@ -1,96 +1,74 @@
-# 🎮 M'aider
+<img src="assets/header.svg" width="100%" alt="M'aider, Unity Developer: C#, gameplay code, designer configs, UI">
 
-> Стиль readme взаимствован у HappySuron.
+**Русский** · [English](README.en.md) · [Telegram](https://t.me/Dambalder)
 
-![Unity](https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+Делаю игры на Unity, в основном на геймджемах. В командах отвечаю за три вещи:
 
----
+- **Код на C#:** программирую игровую логику.
+- **Конфиги для геймдизайнеров:** настраивать игру удобно и без программиста.
+- **UI:** добавляю, настраиваю и программирую интерфейс.
 
-## 🌍 Навигация / Navigation
+## Игры
 
-- 🇷🇺 [Русский](#ru)
-- 🇬🇧 [English](#en)
-- 📸 [Галерея / Gallery](#gallery)
-- 📫 [Контакты / Contacts](#contacts)
+### [Mutator](https://myindie.net/games/game/mutator_btx)
 
----
+<a href="https://myindie.net/games/game/mutator_btx"><img src="assets/mutator_banner.jpg" width="100%" alt="Mutator"></a>
 
-<a id="ru"></a>
+Tower defense наоборот: вы управляете эволюцией мутантов, передаёте способности по наследству и ломаете защитные башни, чтобы вырваться из лаборатории.
 
-## 🇷🇺 Русский
+Командная игра Go!Street games для UralGameJam 2026. [Страница игры](https://myindie.net/games/game/mutator_btx) · [Видео](https://youtu.be/rnDa-Q9X0NY)
 
-### 🎮 Игры
+<img src="assets/mutator_1.jpg" width="49%" alt="Mutator: лаборатория и башни"> <img src="assets/mutator_2.jpg" width="49%" alt="Mutator: мутанты атакуют башню">
 
-| Проект | Жанр | Описание |
-|--------|------|----------|
-| **[Mutator](https://myindie.net/games/game/mutator_btx)** | Стратегия, tower offense | Tower defense наоборот: вы управляете эволюцией мутантов, передаёте способности по наследству и ломаете защитные башни, чтобы вырваться из лаборатории. Командная игра Go!Street games на Unity для UralGameJam 2026. **Моя роль:** программирование на C#, удобные конфиги для геймдизайнеров, вёрстка, настройка и программирование UI. [Видео](https://youtu.be/rnDa-Q9X0NY) |
-| **[SandDally](https://zlakotindev.itch.io/sanddaly)** | Приключение, экшен | Выживание в пустыне с двумя альтер эго героя: один говорит правду, другой лжёт. Нужно идти на звук к источнику воды и понять, кому верить. Игра для Siberian Game Jam, ноябрь 2025, тема «Прозрение». **Моя роль:** программирование на C#, удобные конфиги для геймдизайнеров, вёрстка, настройка и программирование UI. |
+### [SandDally](https://zlakotindev.itch.io/sanddaly)
 
-### ⚙️ Техпроекты
+<img src="assets/sanddally_4.jpg" width="49%" alt="SandDally: выбор кувшина"> <img src="assets/sanddally_5.jpg" width="49%" alt="SandDally: диалог с альтер эго">
 
-> 🤖 Эти проекты сделаны только через AI.
+Выживание в пустыне с двумя альтер эго героя: один говорит правду, другой лжёт. Нужно идти на звук к источнику воды и понять, кому верить.
 
-| Проект | Область | Описание |
-|--------|---------|----------|
-| **[StudyPath](https://studypath.ru)** | Веб-платформа | Сервис для репетиторов и учеников: расписание с учётом оплат, домашние задания, тесты с автопроверкой, курсы, редактор формул и напоминания в Telegram. ASP.NET Core, JavaScript, SQLite. |
-| **Структура** | Химический редактор | Приложение для Android: рисование молекул в 2D, 3D-модели, поиск веществ в PubChem, механизмы реакций, белки, кристаллы и спектры. React, TypeScript, Mol\*, RDKit, OpenChemLib. |
+Игра для Siberian Game Jam, ноябрь 2025, тема «Прозрение». [Страница игры](https://zlakotindev.itch.io/sanddaly)
 
----
+<details>
+<summary>Ещё скриншоты</summary>
+<br>
+<img src="assets/sanddally_3.jpg" width="49%" alt="SandDally: герой слышит звук"> <img src="assets/sanddally_1.jpg" width="49%" alt="SandDally: пустыня">
+</details>
 
-<a id="en"></a>
+## Сделано только через AI
 
-## 🇬🇧 English
+Два приложения, которые я целиком собрал с помощью AI.
 
-### 🎮 Games
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/studypath_calendar.jpg" width="100%" alt="StudyPath: календарь уроков">
+<h3><a href="https://studypath.ru">StudyPath</a></h3>
+<p>Платформа для репетиторов и учеников: расписание с учётом оплат, домашние задания, тесты с автопроверкой и напоминания в Telegram.</p>
+<p><code>ASP.NET Core</code> <code>JavaScript</code> <code>SQLite</code></p>
+</td>
+<td width="50%" valign="top">
+<img src="assets/struktura_1.jpg" width="100%" alt="Структура: кофеин в 2D и 3D">
+<h3>Структура</h3>
+<p>Химический редактор для Android: молекулы в 2D и 3D, поиск в PubChem, механизмы реакций, белки, кристаллы и спектры.</p>
+<p><code>React</code> <code>TypeScript</code> <code>Mol*</code> <code>RDKit</code></p>
+</td>
+</tr>
+</table>
 
-| Project | Genre | Description |
-|---------|-------|-------------|
-| **[Mutator](https://myindie.net/games/game/mutator_btx)** | Strategy, tower offense | Tower defense in reverse: guide the evolution of mutants, pass abilities down the generations and destroy defense towers to escape the lab. A Go!Street games team project made with Unity for UralGameJam 2026. **My role:** C# programming, designer-friendly configs, UI setup and programming. [Video](https://youtu.be/rnDa-Q9X0NY) |
-| **[SandDally](https://zlakotindev.itch.io/sanddaly)** | Adventure, action | Desert survival with two alter egos: one tells the truth, the other lies. Follow the sound to the only water source and work out whom to trust. Made for Siberian Game Jam, November 2025. **My role:** C# programming, designer-friendly configs, UI setup and programming. |
+<details>
+<summary>Ещё скриншоты: StudyPath</summary>
+<br>
+<img src="assets/studypath_courses.jpg" width="49%" alt="StudyPath: прогресс по курсу"> <img src="assets/studypath_tests.jpg" width="49%" alt="StudyPath: создание теста">
+<img src="assets/studypath_homework.jpg" width="49%" alt="StudyPath: домашние задания">
+</details>
 
-### ⚙️ Tech Projects
+<details>
+<summary>Ещё скриншоты: Структура</summary>
+<br>
+<img src="assets/struktura_2.jpg" width="49%" alt="Структура: механизм реакции"> <img src="assets/struktura_3.jpg" width="49%" alt="Структура: кристалл соли">
+</details>
 
-> 🤖 These projects were built entirely with AI.
+## Связаться
 
-| Project | Field | Description |
-|---------|-------|-------------|
-| **[StudyPath](https://studypath.ru)** | Web platform | A service for tutors and students: lesson schedule with payment tracking, homework, auto-graded tests, courses, a formula editor and Telegram reminders. ASP.NET Core, JavaScript, SQLite. |
-| **Struktura** | Chemical editor | An Android app for drawing molecules in 2D, viewing 3D models, searching PubChem, and working with reaction mechanisms, proteins, crystals and spectra. React, TypeScript, Mol\*, RDKit, OpenChemLib. |
-
----
-
-<a id="gallery"></a>
-
-## 📸 Галерея / Gallery
-
-### 🧬 Mutator
-
-<img src="assets/mutator_banner.jpg" width="808" alt="Mutator: баннер игры">
-
-<img src="assets/mutator_1.jpg" width="400" alt="Mutator: лаборатория и башни"> <img src="assets/mutator_2.jpg" width="400" alt="Mutator: мутанты атакуют башню">
-
-### 🏜️ SandDally
-
-<img src="assets/sanddally_3.jpg" width="400" alt="SandDally: герой слышит звук"> <img src="assets/sanddally_4.jpg" width="400" alt="SandDally: выбор кувшина">
-<img src="assets/sanddally_5.jpg" width="400" alt="SandDally: диалог с альтер эго"> <img src="assets/sanddally_1.jpg" width="400" alt="SandDally: пустыня">
-
-### 🎓 StudyPath
-
-<img src="assets/studypath_calendar.jpg" width="400" alt="StudyPath: календарь уроков"> <img src="assets/studypath_homework.jpg" width="400" alt="StudyPath: домашние задания">
-<img src="assets/studypath_courses.jpg" width="400" alt="StudyPath: прогресс по курсу"> <img src="assets/studypath_tests.jpg" width="400" alt="StudyPath: создание теста">
-
-### ⚗️ Структура / Struktura
-
-<img src="assets/struktura_1.jpg" width="400" alt="Структура: кофеин в 2D и 3D"> <img src="assets/struktura_2.jpg" width="400" alt="Структура: механизм реакции">
-<img src="assets/struktura_3.jpg" width="400" alt="Структура: кристалл">
-
----
-
-<a id="contacts"></a>
-
-## 📫 Контакты / Contacts
-
-- ✉️ Email: [pavl1kpr.03@gmail.com](mailto:pavl1kpr.03@gmail.com)
-- 💬 Telegram: [@Dambalder](https://t.me/Dambalder)
+Telegram: [@Dambalder](https://t.me/Dambalder)<br>
+Почта: [pavl1kpr.03@gmail.com](mailto:pavl1kpr.03@gmail.com)
